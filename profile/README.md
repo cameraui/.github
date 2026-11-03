@@ -11,7 +11,7 @@ Every camera you own. One app. camera.ui turns your IP cameras into one system o
 - [clients](https://github.com/cameraui/clients) - client libraries that talk to a camera.ui server
 - [docker](https://github.com/cameraui/docker) - Docker images for CPU, Intel, NVIDIA and AMD
 - [homeassistant-integration](https://github.com/cameraui/homeassistant-integration) - Home Assistant integration
-- [homeassistant-apps](https://github.com/cameraui/homeassistant-apps) - Home Assistant add-ons
+- [homeassistant-apps](https://github.com/cameraui/homeassistant-apps) - camera.ui as an app for Home Assistant OS
 - [automations](https://github.com/cameraui/automations) - automation blueprints to share and import
 - [docs](https://github.com/cameraui/docs) - the documentation at [docs.cameraui.com](https://docs.cameraui.com)
 
