@@ -13,6 +13,7 @@ Every camera you own. One app. camera.ui turns your IP cameras into one system o
 - [homeassistant-integration](https://github.com/cameraui/homeassistant-integration) - Home Assistant integration
 - [homeassistant-apps](https://github.com/cameraui/homeassistant-apps) - camera.ui as an app for Home Assistant OS
 - [automations](https://github.com/cameraui/automations) - automation blueprints to share and import
+- [locales](https://github.com/cameraui/locales) - the texts of camera.ui in every language, translations welcome
 - [docs](https://github.com/cameraui/docs) - the documentation at [docs.cameraui.com](https://docs.cameraui.com)
 
 ## Building blocks
