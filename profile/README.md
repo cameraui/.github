@@ -1,6 +1,6 @@
 # camera.ui
 
-Every camera you own. One app. camera.ui turns your IP cameras into one system on your own hardware, with apps for desktop, phone and TV. Learn more at [cameraui.com](https://cameraui.com).
+Every camera you own. One app. camera.ui is the local-first camera and NVR platform: it turns your IP cameras into one system on your own hardware, with apps for desktop, phone and TV. Learn more at [cameraui.com](https://cameraui.com).
 
 ## Projects
 
